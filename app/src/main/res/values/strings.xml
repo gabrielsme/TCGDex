@@ -1,3 +1,22 @@
 <resources>
     <string name="app_name">TCGDex</string>
+    <string name="search_placeholder">Search for a card…</string>
+    <string name="search_idle_message">Search for a Pokémon card</string>
+    <string name="search_no_results">No cards found</string>
+    <string name="retry">Retry</string>
+    <string name="back">Back</string>
+    <string name="detail_title">Card Details</string>
+    <string name="detail_hp">HP %1$d</string>
+    <string name="detail_category">Category</string>
+    <string name="detail_stage">Stage</string>
+    <string name="detail_evolves_from">Evolves from</string>
+    <string name="detail_rarity">Rarity</string>
+    <string name="detail_illustrator">Illustrator</string>
+    <string name="detail_set">Set</string>
+    <string name="detail_regulation">Regulation</string>
+    <string name="detail_retreat_cost">Retreat cost</string>
+    <string name="detail_description">Description</string>
+    <string name="detail_attacks">Attacks</string>
+    <string name="detail_weaknesses">Weaknesses</string>
+    <string name="detail_attack_cost">Cost: %1$s</string>
 </resources>

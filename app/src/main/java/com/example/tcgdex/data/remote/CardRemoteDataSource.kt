@@ -3,6 +3,7 @@ package com.example.tcgdex.data.remote
 import com.example.tcgdex.model.CardBrief
 import com.example.tcgdex.model.CardDetail
 import retrofit2.Response
+import kotlin.coroutines.cancellation.CancellationException
 
 class CardRemoteDataSource(
     private val apiService: TcgDexApiService,
@@ -38,6 +39,8 @@ class CardRemoteDataSource(
             } else {
                 NetworkResult.Error(response.code(), response.errorBody()?.string())
             }
+        } catch (e: CancellationException) {
+            throw e
         } catch (e: Exception) {
             NetworkResult.Exception(e)
         }
